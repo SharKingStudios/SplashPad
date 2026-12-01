@@ -1,111 +1,52 @@
 <p align="center">
-  <img src="./CAD/Renders/banner.png" alt="Banner" width="600" />
+  <img src="./CAD/Renders/banner.png" alt="SplashPad render" width="100%" />
 </p>
 
-# SplashPad – Because You Deserve More Buttons  
+# SplashPad – Because You Deserve More Buttons
 
-### A Tiny, Glowing, Feature-Packed Macropad for Maximum Efficiency™  
+### Nine keys, a rotary encoder, and a small RGB lighting system.
 
-*(Or just a cool way to press "Play" on your music.)*  
+SplashPad is a compact macropad built around the Seeed Studio XIAO RP2040. It combines a 3 x 3 key matrix, a clickable rotary encoder, and fourteen SK6812 Mini LEDs in a small custom PCB and case.
 
----
+The default firmware provides media controls, utility shortcuts, encoder volume control, and several LED modes. It is designed to be easy to remap for coding, editing, gaming, or whatever needs a few dedicated buttons.
 
-## Renders 
-*Visuals because everyone loves eye candy.*
+I built this macropad for [Hackpad](https://hackpad.hackclub.com), a Hack Club YSWS project run by [Alex Ren](https://github.com/qcoral). With the project's funding, I wanted to create something that was practical enough to use every day while still feeling personal.
 
-![Case Render](/CAD/Renders/caseRender.png)
-![Front PCB Render](/CAD/Renders/frontPCBRender.png)
-![Back PCB Render](/CAD/Renders/backPCBRender.png)
-![Schematic Picture](/CAD/Renders/schematic.png)
-![PCB Design Picture](/CAD/Renders/PCBRender.png)
+The result is a small device for coding, gaming, and media control that also gave me room to experiment with a custom case, lighting, and firmware.
 
----
-## BOM
-All the bits and pieces needed can be found **[here](/BOM.md)**.
+> **Where this project is at:** Built and one of the projects I use most consistently!
 
----
+## Renders
 
-## What is this?  
-It’s a **custom macropad** built with the **Seeed Studio XIAO RP2040**, **KMK firmware**, and **way too many LEDs**. Whether you’re gaming, editing, coding, or just pressing random buttons for fun, this thing’s got you covered.
+<p align="center">
+  <img src="./CAD/Renders/caseRender.png" alt="SplashPad case render" width="100%" />
+  <img src="./CAD/Renders/frontPCBRender.png" alt="Front PCB render" width="100%" />
+  <img src="./CAD/Renders/backPCBRender.png" alt="Back PCB render" width="100%" />
+  <img src="./CAD/Renders/schematic.png" alt="Schematic render" width="100%" />
+  <img src="./CAD/Renders/PCBRender.png" alt="PCB routing render" width="100%" />
+</p>
 
-### Features:
-- **3x3 Matrix** – Nine glorious keys to map to whatever your heart desires.
-- **Rotary Encoder** – Twist for volume, scroll, or secret hacker functions.
-- **Clickable Encoder Button** – Because sometimes, twisting isn’t enough.
-- **14 SK6812 Mini LEDs** – Way too many for a macropad this size. But hey, ✨blinkenlights✨.
-- **Multiple LED Modes** – Solid, Rainbow, Wave, and Grid Fade, for when you need that cyberpunk aesthetic.
-- **KMK Firmware** – Python-powered and open-source, because we like freedom.
+## Hardware Specifications
 
----
+| Specification | Details |
+| :--- | :--- |
+| Microcontroller | Seeed Studio XIAO RP2040 |
+| Keys | 3 x 3 matrix, nine keys total |
+| Encoder | Rotary encoder with push switch |
+| LEDs | Fourteen SK6812 Mini addressable LEDs |
+| Firmware | KMK and QMK options |
+| Case | 3D-printable CAD files included |
 
-## How It Works:
-This macropad runs **KMK**, which means you get:
-- **Custom Keymaps** – Map macros, media keys, or even full-blown scripts.
-- **Dynamic Layers** – More functions per button? Yes, please.
-- **LED Control** – Pulsing blue? Rainbow waves? Subtle grid fade? Pick your poison.
-- **Rotary Encoder Support** – Spin for volume, brightness, scrolling, or **whatever**.
+The complete bill of materials is available in [BOM.md](./BOM.md).
 
----
+## Contributing
 
-## Default Keymap (For the Lazy):
-*(Change it if you want, I'm not your boss.)*
+Want to make it better? Open a pull request, suggest a feature, or share an improvement.
 
-### **3x3 Button Layout:**
-| Row   | Key 1  | Key 2      | Key 3           |
-|-------|--------|------------|-----------------|
-| **1** | Rewind | Play/Pause | Fast Forward    |
-| **2** | Media  | Calculator | Cmd+R (Refresh) |
-| **3** | Left   | Right      | Cmd+L (Lock)    |
+## Disclaimer
 
-### **Rotary Encoder:**
-- **Left Turn** → Volume Down
-- **Right Turn** → Volume Up
-- **Press Button** → Cycle LED modes
+If it breaks or opens a black hole, that's on you.
 
----
+## License
 
-## How to Use:  
-1. **Flash KMK** onto your XIAO RP2040. *(If you don’t know how, Google it.)*
-2. **Drop `kb.py` and `main.py`** onto your board.
-3. **Plug it in.** Watch the lights do their thing.
-4. **Press buttons.** Turn the knob. Make magic happen.
-
----
-
-## LED Modes:
-Because a macropad without RGB is just a fancy calculator.
-
-- **Solid Mode** – A slow, pulsing blue (totally not just lazy coding).
-- **Rainbow Mode** – Taste the colors.
-- **Wave Mode** – Water flow effect because vibes.
-- **Grid Fade Mode** – Simulates sunlight through water. Or something poetic like that.
-
-*(Press the encoder button to switch between them.)*
-
----
-
-## Why?
-I built this macropad for [Hackpad](https://hackpad.hackclub.com/)—an awesome Hack Club YSWS project run by [Alex Ren](https://github.com/qcoral). With a the (hopeful) funding provided by the project, I wanted to create something that’s as practical as it is playful. Whether you're coding, gaming, or just jamming to your favorite tunes, this macropad is my way of saying:
-
-#### why settle for ordinary when you can hack something extraordinary?
-
-## The Biggest Challenge:
-I wanted to use nice thick wires for my PCB (0.6mm) and routing all of these took quite a bit of effort. I think the time spent was definitely worth it, as the routing looks *awesome*.
-
----
-
-## Future Plans (Maybe):  
-- OLED Screen? 🤔  
-- Bluetooth support? (If I hate myself enough to deal with that.)
-- More layers? (How many is too many? Asking for a friend.)
-- MIDI support? (Why not turn this into a DJ controller?)
-
----
-
-## Contribute  
-Want to make it better? Open a PR, suggest a feature, or just yell at me on GitHub.
-
----
-
-## Disclaimer  
-This project is 100% free, open-source, and powered by **vibes**. If it breaks, explodes, or opens a black hole, **that’s on you.**
+This project is released under the [MIT License](./LICENSE).
